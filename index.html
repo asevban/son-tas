@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Son Taş: Ok Bulmacası</title>
+<meta name="description" content="Taşları ok yönünde kaydır, eşleri birleştir, tek taş bırak. Süre yok, can yok." />
+<link rel="canonical" href="https://asevban.github.io/son-tas/" />
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:720px;margin:0 auto;padding:32px 20px 64px;line-height:1.65;color:#1f2328;background:#f8f7f4}
+  h1{font-size:26px;margin-bottom:8px} h2{font-size:18px;margin-top:24px;color:#8a5612}
+  .card{background:#fff;border:1px solid #e5e1d8;border-radius:14px;padding:18px 20px;margin-top:16px}
+  nav a{margin-right:14px} a{color:#8a5612}
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+  .btn{display:inline-block;padding:10px 18px;border-radius:10px;background:#1f2328;color:#fff;text-decoration:none;font-weight:600}
+  .btn[hidden]{display:none}
+</style>
+<script>
+// Mağaza adresleri belli olunca doldur; boşken otomatik yönlendirme yapılmaz.
+const PLAY_URL = '';
+const APPSTORE_URL = '';
+(function () {
+  const ua = navigator.userAgent || '';
+  if (/Android/i.test(ua) && PLAY_URL) location.replace(PLAY_URL);
+  else if (/iPhone|iPad|iPod/i.test(ua) && APPSTORE_URL) location.replace(APPSTORE_URL);
+})();
+</script>
+</head>
+<body>
+<nav><a href="index.html">Ana sayfa</a><a href="privacy.html">Gizlilik (TR)</a><a href="privacy-en.html">Privacy (EN)</a><a href="support.html">Destek / Support</a></nav>
+<h1>Son Taş: Ok Bulmacası</h1>
+<div class="card">
+<p>Taşları ok yönünde kaydır, aynı sayıları birleştir, tahtada tek taş bırak. Süre yok, can yok, şans yok.</p>
+<div class="btns">
+  <a id="playLink" class="btn" href="#" hidden>Google Play</a>
+  <a id="iosLink" class="btn" href="#" hidden>App Store</a>
+</div>
+<p><a href="privacy.html">Gizlilik Politikası (TR)</a> · <a href="privacy-en.html">Privacy Policy (EN)</a> · <a href="support.html">Destek / Support</a></p>
+</div>
+<script>
+if (PLAY_URL) { const a = document.getElementById('playLink'); a.href = PLAY_URL; a.hidden = false; }
+if (APPSTORE_URL) { const a = document.getElementById('iosLink'); a.href = APPSTORE_URL; a.hidden = false; }
+</script>
+</body>
+</html>
